@@ -1,14 +1,20 @@
+![Profile Views](https://komarev.com/ghpvc/?username=mb0-ez&color=blue&style=for-the-badge)
+
 # 👋 Hi,
 
-## 🚀 About Me
-
+## 🚀 About Me 
 I'm a passionate developer and student who enjoys building projects in web development, game servers, and automation tools. I like learning new technologies and applying them to real-world problems.
 
 * 💻 Interests: Web Development, Game Servers (Minecraft/Discord), AI tools
 * 🌍 Based In: Sri Lanka
 
 ---
-
+## Coding Languages! 
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+---
 ## 🧠 Skills
 
 **Languages:**
@@ -16,12 +22,19 @@ I'm a passionate developer and student who enjoys building projects in web devel
 * HTML, CSS, JavaScript
 * Python (basic–intermediate)
 
-**Tools & Platforms:**
+---
 
-* Git & GitHub
-* Discord Bots
-* Netlify / Basic Hosting
-* Windows / Linux basics
+## 🛠️ Tools & Platforms
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
+
+### 📌 Also experienced with:
+- Git & GitHub
+- Discord Bots
+- Netlify / Basic Hosting
+- Windows / Linux basics
 
 ---
 
@@ -39,7 +52,7 @@ I'm a passionate developer and student who enjoys building projects in web devel
 
 ## 📫 Contact Me
 
-* 💬 Discord: [Click Me!](https://discord.com/users/1455225490016305163)
+* 💬 Discord:[Click Me!](https://discord.com/users/1455225490016305163)
 * 📧 Email: mbodinagoda@gmail.com
 * 🌐 Portfolio: [Click Me!](https://t3xra.netlify.app)
 
