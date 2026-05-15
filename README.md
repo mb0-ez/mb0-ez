@@ -16,7 +16,6 @@ I'm a passionate developer and student who enjoys building projects in web devel
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ---
 ## 🧠 Skills
-![T3XRA'S  GitHub stats](https://github-readme-stats.vercel.app/api?username=mb0-ez&show_icons=true&theme=radical)
 **Languages:**
 
 * HTML, CSS, JavaScript
@@ -56,6 +55,9 @@ I'm a passionate developer and student who enjoys building projects in web devel
 * 📧 Email: mbodinagoda@gmail.com
 * 🌐 Portfolio: [Click Me!](https://t3xra.netlify.app)
 
+---
+### 📌 Stats!
+![GitHub Streak](https://streak-stats.demolab.com?user=mb0-ez&theme=radical)
 ---
 
 ## ⚡ Fun Fact
