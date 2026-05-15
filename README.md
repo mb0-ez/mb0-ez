@@ -16,7 +16,7 @@ I'm a passionate developer and student who enjoys building projects in web devel
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ---
 ## 🧠 Skills
-
+![T3XRA'S  GitHub stats](https://github-readme-stats.vercel.app/api?username=mb0-ez&show_icons=true&theme=radical)
 **Languages:**
 
 * HTML, CSS, JavaScript
